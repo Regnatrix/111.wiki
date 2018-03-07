@@ -1,0 +1,2 @@
+2: Safnarinn
+Leikurinn gengur út á að safna fallandi kúlum á bretti sem spilarinn getur fært fram og til baka í Xplani.  Þegar leikmaðurinn hefur náð að grípa ákveðið magn af kúlum þá stækkar brettið og því verður auðveldara að góma fleiri kúlur. Leikurinn vinnst með því að brettið er komið í ákveðna stærð(hugsanlega breidd skjásins).  Leikurinn tapast ef leikmaður missir af ákv. Fjölda kúlna.
